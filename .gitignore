@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+dist/
+.next/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
